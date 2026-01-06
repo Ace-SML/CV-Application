@@ -1,0 +1,107 @@
+/* --- Reset & basics --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  color: #2f3640;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+h1, h2 {
+  color: #273c75;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* --- Container --- */
+div {
+  margin-bottom: 30px;
+}
+
+/* --- Input fields --- */
+input, textarea {
+  width: 100%;
+  padding: 10px 15px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #dcdde1;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #273c75;
+  box-shadow: 0 0 5px rgba(39,60,117,0.2);
+}
+
+/* --- Textarea adjustments --- */
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* --- Buttons --- */
+button {
+  background-color: #273c75;
+  color: #f5f6fa;
+  border: none;
+  padding: 10px 18px;
+  margin-right: 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #192a56;
+  transform: translateY(-2px);
+}
+
+/* --- Preview (display) mode --- */
+p {
+  background: #dcdde1;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* --- Sections styling --- */
+h2 {
+  border-bottom: 2px solid #273c75;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* --- Container box --- */
+.section {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.section:hover {
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+/* --- Responsive --- */
+@media (min-width: 768px) {
+  .container {
+    width: 70%;
+    margin: auto;
+  }
+}
